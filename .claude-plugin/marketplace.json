@@ -1,0 +1,11 @@
+{
+  "name": "keencrest-skills",
+  "owner": { "name": "Keencrest (Data Gleaner)", "url": "https://github.com/datagleaner" },
+  "plugins": [
+    {
+      "name": "keencrest-leads",
+      "source": "./plugins/keencrest-leads",
+      "description": "Company name to website, website to public contact details, and CSV lead-list enrichment, on your own Apify account."
+    }
+  ]
+}
