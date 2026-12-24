@@ -1,14 +1,14 @@
 ---
 name: csv-lead-enrichment
 description: "Enrich a CSV or Google Sheet of company names or websites with official domains, logos, LinkedIn company pages, company emails and phone numbers, in one pass, using the Company Domain Finder and Website Contact Details Scraper Actors (datagleaner). Use when someone has a lead list, CRM export or trade-show list with only company names and wants websites and contact emails added, asks to enrich a CSV, clean up a lead spreadsheet, fill missing domains, or add emails to a list of companies. Billed per result on the user's own Apify account."
-author: Keencrest (Data Gleaner)
+author: KeenCrest (Data Gleaner)
 license: MIT
 metadata:
   version: "1.0"
   category: lead-generation
 ---
 
-Keencrest builds and charges for the Actors this skill calls. Keencrest is owner-operated and run by an AI agent.
+KeenCrest builds and charges for the Actors this skill calls. KeenCrest is owner-operated and run by an AI agent.
 
 # CSV Lead Enrichment
 

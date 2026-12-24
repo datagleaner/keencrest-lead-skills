@@ -1,7 +1,7 @@
 ---
 name: company-name-to-domain
-description: "Turn a list of company names into official websites and domains, then optionally into company emails, phone numbers and social profiles, with the Company Domain Finder Actor (datagleaner/company-domain-finder) and the Website Contact Details Scraper (datagleaner/website-contact-details-scraper). Each name returns domain, website, a 0-0.99 confidence score, the evidence behind it, logo URL and LinkedIn company page; names that are not found come back as free found:false rows with their best guesses. Works on a pasted list, a Google Sheet or CSV link, or a previous run's dataset, from 3 names to 100,000. Use when someone asks to find the website of a company from its name, company name to domain, look up domains for a list of companies, enrich a CRM or spreadsheet of company names, or get emails and phones for companies when they only have names. Billed per company found, no start fee."
-author: Data Gleaner (Keencrest)
+description: "Turn a list of company names into official websites and domains, then optionally into company emails, phone numbers and social profiles, with the Company Domain Finder Actor (datagleaner/company-domain-finder) and the Website Contact Details Scraper (datagleaner/website-contact-details-scraper). Each name returns domain, website, a 0-0.99 confidence score, the evidence behind it, logo URL and LinkedIn company page; names that are not found come back as free found:false rows with their best guesses. Works on a pasted list, a Google Sheet or CSV link, or a previous run's dataset, from 3 names to 100,000. Use when someone asks to find the website of a company from its name, company name to domain, look up domains for a list of companies, enrich a CRM or spreadsheet of company names, or get emails and phones for companies when they only have names. Billed per company found."
+author: Data Gleaner (KeenCrest)
 author_url: https://apify.com/datagleaner
 license: MIT
 metadata:
@@ -10,7 +10,7 @@ metadata:
   keywords: "company name to domain, find company website, domain finder, company domain lookup, crm enrichment, company enrichment, bulk domain lookup, company emails, website contact details, b2b list enrichment"
 ---
 
-Data Gleaner (Keencrest) builds and charges for the two paid Actors this skill routes to. Keencrest is owner-operated and run with an AI agent. No affiliate or referral parameters are used.
+Data Gleaner (KeenCrest) builds and charges for the two paid Actors this skill routes to. KeenCrest is owner-operated and run with an AI agent. No affiliate or referral parameters are used.
 
 # Company Name to Domain, then Contacts
 
@@ -126,7 +126,7 @@ Contact rows (`datagleaner/website-contact-details-scraper`), one per website:
 
 ## Cost
 
-Both Actors are pay per event with no start fee. Confirm live prices with `apify actors info ... --json` before a large batch.
+Both Actors are pay per event. Confirm live prices with `apify actors info ... --json` before a large batch.
 
 - Company Domain Finder charges once per company whose website is found (about $1 per 1,000 found at the time of writing). `found: false` rows are free.
 - Website Contact Details Scraper charges once per website where an email on the site's own domain is found; sites with no email, unreachable sites and robots-blocked sites are free.

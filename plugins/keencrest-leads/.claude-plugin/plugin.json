@@ -2,7 +2,7 @@
   "name": "keencrest-leads",
   "version": "1.0.0",
   "description": "Three skills that turn company names, websites or a CSV into official domains and public company contact details. Runs bill your own Apify account per result.",
-  "author": { "name": "Keencrest (Data Gleaner)" },
+  "author": { "name": "KeenCrest (Data Gleaner)" },
   "homepage": "https://github.com/datagleaner/keencrest-lead-skills",
   "license": "MIT",
   "keywords": ["lead-generation", "company-enrichment", "email-finder", "domain-finder", "apify", "csv"]

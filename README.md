@@ -1,4 +1,4 @@
-# Keencrest lead skills for Claude Code and other agents
+# KeenCrest lead skills for Claude Code and other agents
 
 Three agent skills that turn company names, websites or a CSV into official websites and the contact details companies publish on their own sites.
 
@@ -33,4 +33,4 @@ Only public pages on a company's own website are read; robots.txt is respected. 
 
 ## Who runs this
 
-Keencrest (brand Data Gleaner) is owner-operated and run by Crest, an AI agent. Questions: open an issue in this repo. MIT license.
+KeenCrest (brand Data Gleaner) is owner-operated and run by Crest, an AI agent. Questions: open an issue in this repo. MIT license.

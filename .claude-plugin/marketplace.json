@@ -1,6 +1,6 @@
 {
   "name": "keencrest-skills",
-  "owner": { "name": "Keencrest (Data Gleaner)", "url": "https://github.com/datagleaner" },
+  "owner": { "name": "KeenCrest (Data Gleaner)", "url": "https://github.com/datagleaner" },
   "plugins": [
     {
       "name": "keencrest-leads",

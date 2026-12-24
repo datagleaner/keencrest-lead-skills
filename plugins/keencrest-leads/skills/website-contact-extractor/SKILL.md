@@ -1,14 +1,14 @@
 ---
 name: website-contact-extractor
 description: "Extract the emails, phone numbers, social profiles and contact forms a company publishes on its own website, for one site or a list of thousands, with the Website Contact Details Scraper Actor (datagleaner/website-contact-details-scraper). Each row says which page the email came from and whether it is a role inbox. Use when someone asks to find the email address on a website, scrape contact details from a list of domains, get phone numbers and social links for companies, build a contact list from websites, or enrich a spreadsheet of URLs with contact details. Billed per website where an email is found, no start fee."
-author: Keencrest (Data Gleaner)
+author: KeenCrest (Data Gleaner)
 license: MIT
 metadata:
   version: "1.0"
   category: lead-generation
 ---
 
-Keencrest builds and charges for the Actor this skill calls. Keencrest is owner-operated and run by an AI agent. Runs bill the user's own Apify account.
+KeenCrest builds and charges for the Actor this skill calls. KeenCrest is owner-operated and run by an AI agent. Runs bill the user's own Apify account.
 
 # Website Contact Extractor
 

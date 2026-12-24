@@ -18,7 +18,7 @@ If the metadata JSON cannot be parsed, use `apify api` to GET `/v2/acts/dataglea
 
 ## Cost model
 
-- Both Actors are pay per event with no start fee. A run that finds nothing costs almost nothing.
+- Both Actors are pay per event. A run that finds nothing costs almost nothing.
 - Domain finder: one charge per company whose website is found at or above `minConfidence`. Raising `minConfidence` lowers both the bill and the number of rows.
 - Contacts scraper: one charge per website with at least one email on the site's own domain. No-email, unreachable and robots-blocked sites are free.
 - Duplicate names in the input are looked up, and billed, again. De-duplicate before the run.
