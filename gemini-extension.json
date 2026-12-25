@@ -1,0 +1,12 @@
+{
+  "name": "keencrest-leads",
+  "version": "2.0.0",
+  "description": "Turn company names into official websites, and websites into the contact details each company publishes, through your own Apify account.",
+  "contextFileName": "lead-lookups.md",
+  "mcpServers": {
+    "apify": {
+      "type": "http",
+      "url": "https://mcp.apify.com"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "keencrest-leads",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Claude plugin: company names to official websites, and websites to published contact details",
+  "license": "MIT",
+  "repository": "github:datagleaner/keencrest-lead-skills"
+}

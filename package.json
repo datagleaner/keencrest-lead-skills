@@ -1,0 +1,8 @@
+{
+  "name": "keencrest-lead-skills",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Claude Code plugin marketplace and agent skills for company lead enrichment",
+  "license": "MIT",
+  "repository": "github:datagleaner/keencrest-lead-skills"
+}

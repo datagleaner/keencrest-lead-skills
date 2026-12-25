@@ -1,6 +1,7 @@
 {
   "name": "keencrest-skills",
   "owner": { "name": "KeenCrest (Data Gleaner)", "url": "https://github.com/datagleaner" },
+  "description": "Company list lookups by KeenCrest: names to official websites, and websites to published contact details.",
   "plugins": [
     {
       "name": "keencrest-leads",

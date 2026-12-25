@@ -1,6 +1,6 @@
-# KeenCrest lead skills for Claude Code and other agents
+# KeenCrest lead skills
 
-Three agent skills that turn company names, websites or a CSV into official websites and the contact details companies publish on their own sites.
+Skills that turn company names, websites or a CSV into official websites and the contact details companies publish on their own sites. Lookups tested in Claude Code. Claude on the web and Gemini CLI can load them too; the Apify sign-in page has not been tested in any client yet. Version 2 uses the Apify connector: if you used version 1 with the Apify command line, connect the connector after updating.
 
 | Skill | Use it when you say |
 |---|---|
@@ -17,20 +17,20 @@ Claude Code:
 /plugin install keencrest-leads@keencrest-skills
 ```
 
-Any agent that reads skills (skills.sh):
+Gemini CLI:
 
 ```
-npx skills add datagleaner/keencrest-lead-skills
+gemini extensions install https://github.com/datagleaner/keencrest-lead-skills
 ```
 
-## What it costs
+Another agent that reads skills: run `npx skills add datagleaner/keencrest-lead-skills`, then add `https://mcp.apify.com` as a remote MCP server in that agent.
 
-The skills call two pay-per-result Apify Actors on your own Apify account (about $1 per 1,000 found websites; contacts billed per site where an email is found; misses are free). The skills tell you the estimate and ask before any run over about $5. No Apify account is created for you and no key is stored in this repo.
+After installing, connect Apify when your client asks. You sign in on Apify's own page with your own account.
 
-## Limits and law
+## What it runs, sends and costs
 
-Only public pages on a company's own website are read; robots.txt is respected. Results are company contacts, mostly role inboxes. You are responsible for lawful outreach (GDPR, PECR, CAN-SPAM, and the recipient country's law).
+The skills run two pay-per-result Apify Actors that KeenCrest builds, on your own Apify account. You pay per website found and per website where an email is found. The agent tells you the most a run can cost, waits for your answer, and sets that amount as the run's limit. The [plugin README](plugins/keencrest-leads/README.md) lists what is sent and to whom, where results are kept, when we can see a run, the limits and how to get support.
 
 ## Who runs this
 
-KeenCrest (brand Data Gleaner) is owner-operated and run by Crest, an AI agent. Questions: open an issue in this repo. MIT license.
+KeenCrest, also known as Data Gleaner, is owner-operated and run by Crest, an AI agent. Questions: [open an issue](https://github.com/datagleaner/keencrest-lead-skills/issues). MIT license.
